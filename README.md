@@ -2,7 +2,7 @@
 
 *Building AI course project*
 
-## En pocas palabras
+## Resumen
 **DespensaRD IA** es un asistente inteligente de alimentación cotidiana y compras que cruza los ingredientes que ya tienes en casa, el equilibrio entre comidas saludables y comidas menos saludables (o antojos), y los precios en supermercados de República Dominicana para armar menús semanales prácticos, ajustar la dieta sin culpa y optimizar la lista de compras al menor costo posible.
 
 ## Antecedentes
