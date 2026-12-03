@@ -50,3 +50,5 @@ El sistema está pensado para estudiantes, trabajadores independientes y hogares
 * Plantilla y guía del curso **Building AI** (*Elements of AI*), desarrollado por la Universidad de Helsinki y Reaktor.
 * Plataforma **GitHub** para la documentación y publicación del proyecto.
 * Fuentes públicas de información de precios y referencia comercial en República Dominicana (como Precios.com.do, MICM Precios Justos y catálogos web de supermercados locales), utilizadas como referencia conceptual y de datos.
+
+![Diagrama de flujo de DespensaRD IA](watermarked_img_4337766500603690394.jpg)
