@@ -1,4 +1,4 @@
-#DespensaRD IA: Menús, Dieta y Precios en RD
+## DespensaRD IA: Menús, Dieta y Precios en RD
 
 *Building AI course project*
 
