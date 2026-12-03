@@ -1,4 +1,4 @@
-# DespensaRD IA: Planificador de Comidas, Equilibrio Nutricional y Comparador de Precios
+#DespensaRD IA: Menús, Dieta y Precios en RD
 
 *Building AI course project*
 
