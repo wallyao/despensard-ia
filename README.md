@@ -8,7 +8,7 @@ Asistente de IA que planifica menús según tu despensa, equilibra comidas salud
 
 ## Antecedentes
 
-En la rutina diaria —entre estudios, trabajo, presupuesto ajustado y falta de tiempo—, planificar qué comer y qué comprar suele generar varios problemas:
+En la rutina diaria entre estudios, trabajo, presupuesto ajustado y falta de tiempo, planificar qué comer y qué comprar suele generar varios problemas:
 
 * **Desperdicio de alimentos y compras duplicadas:** Se compran ingredientes que ya existen en casa mientras otros caducan.
 * **Rigidez o desorden nutricional:** Las dietas extremas suelen abandonarse ante un antojo, mientras que comer sin criterio dificulta mantener un balance.
